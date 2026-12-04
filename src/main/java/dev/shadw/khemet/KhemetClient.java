@@ -32,6 +32,8 @@ public class KhemetClient implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
+		// soundtrack: Minecraft Music (cues in assets/khemet/music_cues.json)
+		ModMusic.init("khemet", net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("khemet", "music_cues.json"), "khemet");
 		// plants have transparent pixels: without a cutout layer they render with a black background
 		BlockRenderLayerMap.INSTANCE.putBlocks(RenderType.cutout(), KhemetBlocks.BLUE_LOTUS, KhemetBlocks.PAPYRUS);
 		dev.shadw.khemet.mobs.GeneratedMobsClient.initClient();

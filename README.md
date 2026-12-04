@@ -62,3 +62,9 @@ python3 _src/build_site.py                                    # the site
 ## Credit
 
 All work in this repository is credited only to SolutionsAsService.
+
+## Music
+
+Khemet carries its own soundtrack, from [minecraft-mod-music](https://github.com/SolutionsAsService/minecraft-mod-music) ([listen](https://minecraft-mod-music.shadw.app/)): six tracks: Dawn on the Nile (desert, day), Night of Nut (night), Offering at the Altar (near any god's altar), Descent into the Duat (underground), The Forgotten Pharaoh and The Sun Pharaoh (their boss fights).
+It is client-side only. A client tick looks at the surroundings once a second (boss close by, altar close by, height, sky, time, the mod's own biome tags) and fades a streamed track in and out; vanilla music waits while one plays; volume follows the Music slider. What plays where is data: `assets/khemet/music_cues.json`. `/khemetmusic on | off | skip` controls it. Written by `tools/wire_mods.py` in minecraft-mod-music; the tracks are `assets/khemet/sounds/music/*.ogg`.
+Checked: the mod compiles against 1.21.4 with the Mojang mappings, `shadw-mod validate` and `lint` pass, every sound event resolves to a file. **Not checked:** that it runs in a client, how the tracks sound in play, and the cue radii and heights, which are first guesses.

@@ -1,0 +1,50 @@
+{
+  "music.khemet_nile_dawn": {
+    "sounds": [
+      {
+        "name": "khemet:music/khemet_nile_dawn",
+        "stream": true
+      }
+    ]
+  },
+  "music.khemet_night_of_nut": {
+    "sounds": [
+      {
+        "name": "khemet:music/khemet_night_of_nut",
+        "stream": true
+      }
+    ]
+  },
+  "music.khemet_offering": {
+    "sounds": [
+      {
+        "name": "khemet:music/khemet_offering",
+        "stream": true
+      }
+    ]
+  },
+  "music.khemet_duat": {
+    "sounds": [
+      {
+        "name": "khemet:music/khemet_duat",
+        "stream": true
+      }
+    ]
+  },
+  "music.khemet_forgotten_pharaoh": {
+    "sounds": [
+      {
+        "name": "khemet:music/khemet_forgotten_pharaoh",
+        "stream": true
+      }
+    ]
+  },
+  "music.khemet_sun_pharaoh": {
+    "sounds": [
+      {
+        "name": "khemet:music/khemet_sun_pharaoh",
+        "stream": true
+      }
+    ]
+  }
+}
