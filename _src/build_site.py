@@ -7,8 +7,8 @@ entity classes. In-game photographs are read from site/img/shots/ and a page nev
 
     python3 _src/build_site.py
 
-This script writes the site's DATA: web/content/pages.json (title, description and body of each page) and web/assets/css/khemet.css, plus
-the images in site/img. The pages themselves are a Nuxt 3 app (nuxt.config.ts, web/): `npm run build` renders them into site/.
+This script writes the site's DATA: web/lib/pages.json (title, description and body of each page) and web/lib/khemet.css, plus
+the images in site/img. The pages themselves are a SvelteKit app (svelte.config.js, web/): `npm run build` renders them into site/.
 The output (site/) is committed. The deploy serves it as static files and never runs this script or Nuxt. The build fails when the
 palette or the Shadw/Vercel deploy files do not hold (see check_palette and check_deploy).
 """
@@ -344,7 +344,7 @@ PAGES = {}
 
 
 def page(title, desc, body, active, path, hue=None, image="/img/og.png"):
-    """Record one page for the Nuxt app (web/content/pages.json). Links keep their meaning: /gods.html is the route /gods."""
+    """Record one page for the SvelteKit app (web/lib/pages.json). Links keep their meaning: /gods.html is the route /gods."""
     slug = "" if path == "index.html" else path.removesuffix(".html")
     body = re.sub(r'href="/([a-z]+)\.html"', lambda m: 'href="/"' if m.group(1) == "index" else f'href="/{m.group(1)}"', body)
     PAGES[slug] = {"title": title, "description": desc, "body": typo(body).strip(), "active": active, "hue": hue, "image": image, "url": SITE_URL + "/" + path}
@@ -765,14 +765,14 @@ def main():
     palette = check_palette()
     check_deploy()
     prepare_assets()
-    (REPO / "web/assets/css").mkdir(parents=True, exist_ok=True)
-    (REPO / "web/assets/css/khemet.css").write_text(css(), encoding="utf-8")
+    (REPO / "web/lib").mkdir(parents=True, exist_ok=True)
+    (REPO / "web/lib/khemet.css").write_text(css(), encoding="utf-8")
     for rel, fn in (("index.html", build_index), ("blocks.html", build_blocks), ("potions.html", build_potions), ("gods.html", build_gods),
                     ("structures.html", build_structures), ("creatures.html", build_creatures), ("relics.html", build_relics), ("install.html", build_install)):
         fn()
-    (REPO / "web/content").mkdir(parents=True, exist_ok=True)
+    (REPO / "web/lib").mkdir(parents=True, exist_ok=True)
     nav = [{"to": "/" if h == "index.html" else "/" + h.removesuffix(".html"), "label": t, "key": k} for h, t, k in NAV]
-    (REPO / "web/content/pages.json").write_text(json.dumps({"site": SITE_URL, "ground": GROUND, "nav": nav, "pages": PAGES}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (REPO / "web/lib/pages.json").write_text(json.dumps({"site": SITE_URL, "ground": GROUND, "nav": nav, "pages": PAGES}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     weight = {p.name: p.stat().st_size for p in (SITE / "img/panels").glob("*.jpg")}
     print(f"site data written: {len(PAGES)} pages (run npm run build to render); palette min delta-E {palette['min_delta_e']} ({palette['min_pair']}); "
           f"min hue contrast {palette['min_contrast']}; first-screen images {sum(weight.values()) // 1024} KB over {len(weight)} files, largest {max(weight.values()) // 1024} KB")

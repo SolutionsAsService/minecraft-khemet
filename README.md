@@ -54,11 +54,11 @@ Textures, models, structures, loot, recipes, worldgen and the site are generated
 python3 tools/gen_content.py && python3 tools/gen_assets.py   # textures, models, lang
 python3 tools/gen_structures.py                               # the .nbt structure files
 python3 tools/gen_data.py                                     # loot, recipes, tags, worldgen, advancements
-python3 _src/build_site.py                                    # the site's data: web/content/pages.json, web/assets/css/khemet.css, site/img
-npm install && npm run build                                  # the site's pages: a Nuxt 3 app (web/) rendered into site/ (node 20+)
+python3 _src/build_site.py                                    # the site's data: web/lib/pages.json, web/lib/khemet.css, site/img
+npm install && npm run build                                  # the site's pages: a SvelteKit app (web/) rendered into site/ (node 20+)
 ```
 
-The site is a Nuxt 3 static app: `build_site.py` computes every figure from the mod's own files and writes the page text as data; `web/app.vue` renders the header, nav, footer and head tags, and `nuxt generate` writes one HTML file per page (`blocks.html`, not `blocks/`). The committed `site/` is what the deploy serves.
+The site is a SvelteKit static app (Svelte 5, adapter-static; it lives in `web/` because `src/` is the mod's Java): `build_site.py` computes every figure from the mod's own files and writes the page text as data; `web/routes/+layout.svelte` renders the header, nav and footer, `web/routes/[[slug]]` the page and its head tags, and `vite build` writes one HTML file per page (`blocks.html`, not `blocks/`). The committed `site/` is what the deploy serves.
 
 **The Chariot** (craftable: leather, three acacia planks, a gold ingot and two sticks): a war chariot for two with a team of ponies drawn in front. Use it to board, look where you want to go, forward and back to drive, sprint for a burst.
 

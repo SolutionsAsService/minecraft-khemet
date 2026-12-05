@@ -8,9 +8,10 @@
 /gradle/
 /design/
 /web/
-/nuxt.config.ts
+/svelte.config.js
+/vite.config.js
 /package.json
 /package-lock.json
 /node_modules/
-/.nuxt/
-/.output/
+/.svelte-kit/
+/build/
