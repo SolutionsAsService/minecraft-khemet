@@ -7,7 +7,9 @@ entity classes. In-game photographs are read from site/img/shots/ and a page nev
 
     python3 _src/build_site.py
 
-The output (site/) is committed. The deploy serves it as static files and never runs this script. The build fails when the
+This script writes the site's DATA: web/content/pages.json (title, description and body of each page) and web/assets/css/khemet.css, plus
+the images in site/img. The pages themselves are a Nuxt 3 app (nuxt.config.ts, web/): `npm run build` renders them into site/.
+The output (site/) is committed. The deploy serves it as static files and never runs this script or Nuxt. The build fails when the
 palette or the Shadw/Vercel deploy files do not hold (see check_palette and check_deploy).
 """
 
@@ -338,43 +340,15 @@ pre {{ white-space: pre-wrap; background: var(--card); border-left: 4px solid va
 """
 
 
+PAGES = {}
+
+
 def page(title, desc, body, active, path, hue=None, image="/img/og.png"):
-    nav = "".join(f'<a href="/{h}"{" aria-current=\"page\"" if k == active else ""}>{t}</a>' for h, t, k in NAV)
-    style = f' style="--hue:var(--{hue})"' if hue else ""
-    return typo(f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)}</title>
-<meta name="description" content="{esc(desc)}">
-<meta property="og:title" content="{esc(title)}">
-<meta property="og:description" content="{esc(desc)}">
-<meta property="og:type" content="website">
-<meta property="og:url" content="{esc(SITE_URL + '/' + path)}">
-<meta property="og:image" content="{SITE_URL}{image}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="{GROUND}">
-<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/style.css">
-</head>
-<body{style}>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <a class="brand" href="/index.html">KHEMET</a>
-  <nav aria-label="Primary">{nav}</nav>
-</header>
-<div class="frieze" aria-hidden="true"></div>
-<main id="main" tabindex="-1">
-{body}
-</main>
-<div class="frieze" aria-hidden="true"></div>
-<footer class="foot">
-  <p>A Minecraft mod for Fabric 1.21.4, the Egyptian sibling of <a href="https://github.com/SolutionsAsService/minecraft-asgard">Asgard</a>. Source: <a href="https://github.com/SolutionsAsService/minecraft-khemet">minecraft-khemet</a>. Built with <a href="https://github.com/SolutionsAsService/shadw-modding">shadw-modding</a>. Credit: SolutionsAsService. Dark theme only. English only.</p>
-</footer>
-</body>
-</html>
-""")
+    """Record one page for the Nuxt app (web/content/pages.json). Links keep their meaning: /gods.html is the route /gods."""
+    slug = "" if path == "index.html" else path.removesuffix(".html")
+    body = re.sub(r'href="/([a-z]+)\.html"', lambda m: 'href="/"' if m.group(1) == "index" else f'href="/{m.group(1)}"', body)
+    PAGES[slug] = {"title": title, "description": desc, "body": typo(body).strip(), "active": active, "hue": hue, "image": image, "url": SITE_URL + "/" + path}
+    return ""
 
 
 def status(tested, untested, hue=None):
@@ -791,12 +765,16 @@ def main():
     palette = check_palette()
     check_deploy()
     prepare_assets()
-    write("style.css", css())
+    (REPO / "web/assets/css").mkdir(parents=True, exist_ok=True)
+    (REPO / "web/assets/css/khemet.css").write_text(css(), encoding="utf-8")
     for rel, fn in (("index.html", build_index), ("blocks.html", build_blocks), ("potions.html", build_potions), ("gods.html", build_gods),
                     ("structures.html", build_structures), ("creatures.html", build_creatures), ("relics.html", build_relics), ("install.html", build_install)):
-        write(rel, fn())
+        fn()
+    (REPO / "web/content").mkdir(parents=True, exist_ok=True)
+    nav = [{"to": "/" if h == "index.html" else "/" + h.removesuffix(".html"), "label": t, "key": k} for h, t, k in NAV]
+    (REPO / "web/content/pages.json").write_text(json.dumps({"site": SITE_URL, "ground": GROUND, "nav": nav, "pages": PAGES}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     weight = {p.name: p.stat().st_size for p in (SITE / "img/panels").glob("*.jpg")}
-    print(f"site written: {len(list(SITE.glob('*.html')))} pages; palette min delta-E {palette['min_delta_e']} ({palette['min_pair']}); "
+    print(f"site data written: {len(PAGES)} pages (run npm run build to render); palette min delta-E {palette['min_delta_e']} ({palette['min_pair']}); "
           f"min hue contrast {palette['min_contrast']}; first-screen images {sum(weight.values()) // 1024} KB over {len(weight)} files, largest {max(weight.values()) // 1024} KB")
 
 

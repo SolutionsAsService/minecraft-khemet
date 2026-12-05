@@ -7,3 +7,10 @@
 /.gradle/
 /gradle/
 /design/
+/web/
+/nuxt.config.ts
+/package.json
+/package-lock.json
+/node_modules/
+/.nuxt/
+/.output/

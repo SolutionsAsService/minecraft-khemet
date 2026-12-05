@@ -6,3 +6,7 @@ run/
 *.iml
 __pycache__/
 *.pyc
+node_modules/
+.nuxt/
+.output/
+dist
