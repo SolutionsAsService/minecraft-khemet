@@ -1,0 +1,1493 @@
+{
+ "GrandPyramid": {
+  "kind": "grand_pyramid",
+  "site": "surface",
+  "tile_map": {},
+  "chest_loot": {
+   "gates": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "item": "vanilla:HealingPotion",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "item": "mod:SunstoneShard",
+     "min": 1,
+     "max": 3,
+     "chance": 0.5
+    }
+   ],
+   "judgement": [
+    {
+     "item": "mod:SunstoneShard",
+     "min": 4,
+     "max": 9
+    },
+    {
+     "item": "vanilla:GoldBar",
+     "min": 3,
+     "max": 7
+    },
+    {
+     "item": "mod:ScarabCharm",
+     "chance": 0.15
+    }
+   ],
+   "vault": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 5,
+     "max": 12
+    },
+    {
+     "item": "vanilla:GoldBar",
+     "min": 8,
+     "max": 16
+    },
+    {
+     "item": "mod:CursedCartouche",
+     "chance": 0.5
+    },
+    {
+     "item": "mod:Khopesh",
+     "chance": 0.25
+    }
+   ],
+   "crypt": [
+    {
+     "item": "vanilla:Bone",
+     "min": 6,
+     "max": 14
+    },
+    {
+     "item": "mod:ScarabCharm",
+     "chance": 0.3
+    },
+    {
+     "item": "vanilla:HealingPotion",
+     "min": 1,
+     "max": 2
+    }
+   ],
+   "throne": [
+    {
+     "item": "mod:CursedCartouche",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 8,
+     "max": 20
+    },
+    {
+     "item": "mod:SunstoneShard",
+     "min": 6,
+     "max": 12
+    }
+   ]
+  },
+  "blueprint": {
+   "width": 121,
+   "height": 94,
+   "ground_row": 60,
+   "rows": [
+    "                                                          GGGGG                                                          ",
+    "                                                          GGGGG                                                          ",
+    "                                                        GGGGGGGGG                                                        ",
+    "                                                        GGGGGGGGG                                                        ",
+    "                                                      GGGGGGGGGGGGG                                                      ",
+    "                                                      GGGGGGGGGGGGG                                                      ",
+    "                                                    BBBBBBBBBBBBBBBBB                                                    ",
+    "                                                    BBBBBBBBBBBBBBBBB                                                    ",
+    "                                                  BBBBBBBBBBBBBBBBBBBBB                                                  ",
+    "                                                  BBBBBBBBBBBBBBBBBBBBB                                                  ",
+    "                                                BBBBBBBBBBBBBBBBBBBBBBBBB                                                ",
+    "                                                BBBBBBBBBBBBBBBBBBBBBBBBB                                                ",
+    "                                              GGGBBBBBBBBBBBBBBBBBBBBBBBGGG                                              ",
+    "                                              GGGBBBBBBBBBBBBBBBBBBBBBBBGGG                                              ",
+    "                                            BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB                                            ",
+    "                                            BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB                                            ",
+    "                                          BBBBBBB.......................BBBBBBB                                          ",
+    "                                          BBBBBBB.......................BBBBBBB                                          ",
+    "                                        BBBBBBB...........................BBBBBBB                                        ",
+    "                                        BBBBBBB...........................BBBBBBB                                        ",
+    "                                      BBBBBBBB.T.........................T.BBBBBBBB                                      ",
+    "                                      BBBBBBBB.............................BBBBBBBB                                      ",
+    "                                    BBBBBBBBBB.............................BBBBBBBBBB                                    ",
+    "                                    BBBBBBBBBB.............................BBBBBBBBBB                                    ",
+    "                                  GGGBBBBBBBBB.............................BBBBBBBBBGGG                                  ",
+    "                                  GGGBBBBBBBBB.............................BBBBBBBBBGGG                                  ",
+    "                                BBBBBBBBBBBBBB.............................BBBBBBBBBBBBBB                                ",
+    "                                BBBBBBBBBBBBBB.T...Cc...............Cc...T.BBBBBBBBBBBBBB                                ",
+    "                              BBBBBBBBBBBBBBBB.....cc...............cc.....BBBBBBBBBBBBBBBB                              ",
+    "                              BBBBBBBBBBBBBBBBLLLLLLLLLLLpppppppLLLLLLLLLLLBBBBBBBBBBBBBBBB                              ",
+    "                            BBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBB                            ",
+    "                            BBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBB                            ",
+    "                          BBBBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBB                          ",
+    "                          BBBBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBB                          ",
+    "                        BBBBBBBBBBBBBBBBBBBBBB.T.................pppppp..T.BBBBBBBBBBBBBBBBBBBBBB                        ",
+    "                        BBBBBBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBB                        ",
+    "                      GGGBBBBBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBGGG                      ",
+    "                      GGGBBBBBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBGGG                      ",
+    "                    BBBBBBBBBBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBBBBBB                    ",
+    "                    BBBBBBBBBBBBBBBBBBBBBBBBBB....pppppp...................BBBBBBBBBBBBBBBBBBBBBBBBBB                    ",
+    "                  BBBBBBBBBBBBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBBBBBBBB                  ",
+    "                  BBBBBBBBBBBBBBBBBBBBBBBBBBBB.T.........................T.BBBBBBBBBBBBBBBBBBBBBBBBBBBB                  ",
+    "                BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB                ",
+    "                BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB                ",
+    "              BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...................pppppp....BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB              ",
+    "              BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB              ",
+    "          ....B....B....B....B.BBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB            ",
+    "          ....B....B....B....B.BBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB            ",
+    "          ....B....B....B....B.BBBBBBBBBBBBBBB.T.........................T.BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGGG          ",
+    "          ...T....T....T.......BBBBBBBBBBBBBBB....pppppp...................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGGG          ",
+    "        BB.....................BBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB        ",
+    "        BB.....................BBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB        ",
+    "      BBBB.....................BBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB      ",
+    "HHHHHHHHHH.....................BBBBBBBBBBBBBBB.............................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB      ",
+    ".................................................................pppppp....BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB    ",
+    "..................................T.....T......T.........................T.BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB    ",
+    "...........................................................................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "...........................................................................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "............Cc..............Cc.............................................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "............cc..............cc...KKKKKKKK..................................BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    " BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB ",
+    " BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB ",
+    "  BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "  BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "   BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   ",
+    "   BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   ",
+    "    BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB    ",
+    "    BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBHHHHHHHHHHHHHHHHHHHHHHH...HHHHHHHHHHHHHHHHHHHHHHHBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB    ",
+    "     BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB....B.......B.......B.......B.......B.......B....BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB     ",
+    "     BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB....B.......B.......B.......B.......B.......B....BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB     ",
+    "      BB................BBBBBBBBBBBB....B.......B.......B.......B.......B.......B....BBBBBBBBBBBB................BB      ",
+    "      BB................BBBBBBBBBBBB...T.......T.......T.......T.......T.......T.....BBBBBBBBBBBB................BB      ",
+    "       B................BBBBBBBBBBBB.................................................BBBBBBBBBBBB................B       ",
+    "       B...T....T.......BBBBBBBBBBBB.................................................BBBBBBBBBBBB...T....T.......B       ",
+    "        ................BBBBBBBBBBBB.................................................BBBBBBBBBBBB................        ",
+    "        ................BBBBBBBBBBBB.................................................BBBBBBBBBBBB................        ",
+    "        ................BBBBBBBBBBBB.................................................BBBBBBBBBBBB................        ",
+    "        ................BBBBBBBBBBBB.................................................BBBBBBBBBBBB................        ",
+    "        ................BBBBBBBBBBBB.................................................BBBBBBBBBBBB................        ",
+    "        ................BBBBBBBBBBBB.................................................BBBBBBBBBBBB................        ",
+    "        .........................................................................................................        ",
+    "        .........................................................................................................        ",
+    "        ................................B.......B.......B.......B.......B.......B................................        ",
+    "        .........Cc.....................B.......B.Cc....B.......B...Cc..B.......B...................Cc...Cc......        ",
+    "        .........cc........KKKKKK.......B.......B.cc....B.......B...cc..B.......B.......KKKKKK......cc...cc......        ",
+    "             BBBBBBBBBBBBBBBBBBBBBBBLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLBBBBBBBBBBBBBBBBBBBBBBB             ",
+    "              BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB              ",
+    "              BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB              ",
+    "               BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB               ",
+    "               BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB               ",
+    "                BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB                ",
+    "                BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB                "
+   ],
+   "rooms": {
+    "entrance": [
+     0,
+     54,
+     9,
+     59
+    ],
+    "hall_of_gates": [
+     10,
+     46,
+     30,
+     59
+    ],
+    "corridor_gate": [
+     31,
+     54,
+     45,
+     59
+    ],
+    "great_gallery": [
+     46,
+     16,
+     74,
+     59
+    ],
+    "throne_room": [
+     49,
+     16,
+     71,
+     28
+    ],
+    "shaft": [
+     59,
+     60,
+     61,
+     69
+    ],
+    "hall_of_judgement": [
+     36,
+     70,
+     84,
+     86
+    ],
+    "corridor_west": [
+     24,
+     82,
+     35,
+     86
+    ],
+    "crypt_west": [
+     8,
+     72,
+     23,
+     86
+    ],
+    "corridor_east": [
+     85,
+     82,
+     96,
+     86
+    ],
+    "treasure_vault": [
+     97,
+     72,
+     112,
+     86
+    ]
+   },
+   "chests": [
+    [
+     12,
+     58,
+     "gates"
+    ],
+    [
+     28,
+     58,
+     "gates"
+    ],
+    [
+     100,
+     85,
+     "vault"
+    ],
+    [
+     105,
+     85,
+     "vault"
+    ],
+    [
+     17,
+     85,
+     "crypt"
+    ],
+    [
+     50,
+     85,
+     "judgement"
+    ],
+    [
+     68,
+     85,
+     "judgement"
+    ],
+    [
+     68,
+     27,
+     "throne"
+    ],
+    [
+     51,
+     27,
+     "throne"
+    ]
+   ],
+   "entrance": [
+    0,
+    58
+   ]
+  }
+ },
+ "GreatSphinx": {
+  "kind": "sphinx",
+  "site": "desert",
+  "tile_map": {
+   "B": "SphinxLimestone",
+   "G": "GoldenSandstone",
+   "H": "HieroglyphBrick",
+   "L": "LapisInlay"
+  },
+  "chest_loot": {
+   "sphinx": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 2,
+     "max": 6
+    },
+    {
+     "item": "mod:SunstoneShard",
+     "min": 2,
+     "max": 5
+    },
+    {
+     "item": "vanilla:HealingPotion",
+     "min": 1,
+     "max": 2
+    }
+   ],
+   "vault": [
+    {
+     "item": "vanilla:GoldBar",
+     "min": 4,
+     "max": 9
+    },
+    {
+     "item": "mod:SunstoneShard",
+     "min": 4,
+     "max": 8
+    },
+    {
+     "item": "mod:Khopesh",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2
+    },
+    {
+     "item": "mod:ScarabCharm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25
+    }
+   ]
+  },
+  "blueprint": {
+   "width": 70,
+   "height": 45,
+   "ground_row": 34,
+   "rows": [
+    "                                                                      ",
+    "                                               LLLLLLLLLLLLL          ",
+    "                                              GGGGGGGGGGGGGGG         ",
+    "                                              BBBBBBBBBBBBBBB         ",
+    "                                              BBBBBBBBBBBBBBB         ",
+    "                                          LLLLLBBBBBBBBBBBBBB         ",
+    "                                          LLLLLBBBBBBBBBBBBBB         ",
+    "                                          LLLLLBBBBBBBBBBBBBBB        ",
+    "                                          LLLLLBBBBBBBBHHHBBBB        ",
+    "                                          LLLLLBBBBBBBBBBBBBBB        ",
+    "                                          LLLLLBBBBBBBBBBBBBHB        ",
+    "                                          LLLLLBBBBBBBBBBBBBHB        ",
+    "                                        BBLLLLLBBBBBBBBBBBBBBB        ",
+    "                                        BBLLLLLBBBBBBBBBBBBBBB        ",
+    "                                        BBLLLLLBBBBBBBBBBBBBBB        ",
+    "                                        BBLLLLLBBBBBBBBBBBHHHH        ",
+    "                                        BBLLLLLBBBBBBBBBBBBBB         ",
+    "                                        BBLLLLLBBBBBBBBBBBBBB         ",
+    "                                        BBLLLLLBBBBBBBBBBBBBB         ",
+    "                                        BBLLLLHHHHHHHHHHH    GG       ",
+    "                                        BBLLLLLBBBBBB        GG       ",
+    "              BBBBBBBBBBBBBBBBBBBBBBB   BBLLLLLBBBBBB        GG       ",
+    "          BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBLLLLLBBBBBB        GG       ",
+    "          BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB        GG       ",
+    "          BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB        GG       ",
+    "      BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB                         ",
+    "      BBBBBB..............................BBB                         ",
+    "      BBBBBB..T.....T.....T.....T.....T...BBB                         ",
+    "      BBBBBB..............................BBBBBBBBBBBBBBBBBBBBBBB     ",
+    "    BBBBBBBB....pppppp....................BBBBBBBBHBBBBBHBBBBBHBB     ",
+    "    BBBBBBBB..............................BBBBBBBBHBBBBBHBBBBBHBB     ",
+    "    BBBBBBBB.....................................................     ",
+    "    BBBBBBBB..Cc.................................................     ",
+    "    BBBBBBBB..cc.................KKKK............................     ",
+    "BBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "            BBBBBBBBBBBBpppBBBBBBBBBBBBBB                             ",
+    "            BB.........................BB                             ",
+    "            BB..T...T..................BB                             ",
+    "            BB..............Cc....Cc...BB                             ",
+    "            BB..............cc....cc...BB                             ",
+    "            BBBBBBBBBBBBBBBBBBBBBBBBBBBBB                             ",
+    "            BBBBBBBBBBBBBBBBBBBBBBBBBBBBB                             ",
+    "                                                                      "
+   ],
+   "rooms": {
+    "chamber": [
+     12,
+     26,
+     41,
+     33
+    ],
+    "tunnel": [
+     42,
+     31,
+     64,
+     33
+    ],
+    "vault": [
+     14,
+     38,
+     38,
+     41
+    ]
+   },
+   "chests": [
+    [
+     14,
+     32,
+     "sphinx"
+    ],
+    [
+     28,
+     40,
+     "vault"
+    ],
+    [
+     34,
+     40,
+     "vault"
+    ]
+   ],
+   "entrance": [
+    64,
+    33
+   ]
+  }
+ },
+ "ObeliskCourt": {
+  "kind": "obelisk_court",
+  "site": "desert",
+  "tile_map": {
+   "B": "RoseGranite",
+   "G": "GoldenSandstone",
+   "H": "HieroglyphBrick",
+   "L": "LapisInlay"
+  },
+  "chest_loot": {
+   "cache": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 1,
+     "max": 4
+    },
+    {
+     "item": "vanilla:Bone",
+     "min": 5,
+     "max": 12
+    },
+    {
+     "item": "mod:SunstoneShard",
+     "min": 1,
+     "max": 3,
+     "chance": 0.6
+    }
+   ],
+   "cache_deep": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 5,
+     "max": 10
+    },
+    {
+     "item": "mod:CursedCartouche",
+     "min": 1,
+     "max": 1,
+     "chance": 0.4
+    },
+    {
+     "item": "vanilla:GoldBar",
+     "min": 3,
+     "max": 6
+    }
+   ]
+  },
+  "blueprint": {
+   "width": 47,
+   "height": 51,
+   "ground_row": 36,
+   "rows": [
+    "                                               ",
+    "                                               ",
+    "                                               ",
+    "                       G                       ",
+    "                      GGG                      ",
+    "                      GGG                      ",
+    "                      GGG                      ",
+    "                     BBBBB                     ",
+    "                     BBBBB                     ",
+    "                     BBBBB                     ",
+    "                     BBBBB                     ",
+    "                     HHHHH                     ",
+    "                    BBBBBBB                    ",
+    "                    BBBBBBB                    ",
+    "                    BBBBBBB                    ",
+    "                    BBBBBBB                    ",
+    "                    HHHHHHH                    ",
+    "                    BBBBBBB                    ",
+    "                    BBBBBBB                    ",
+    "                    BBBBBBB                    ",
+    "    GG  GG          BBBBBBB           GG  GG   ",
+    "    BB  BB         HHHHHHHHH          BB  BB   ",
+    "    BB  BB         BBBBBBBBB          BB  BB   ",
+    "    BB  BB         BBBBBBBBB          BB  BB   ",
+    "    BB  BB         BBBBBBBBB          BB  BB   ",
+    "    BB  BB         BBBBBBBBB          BB  BB   ",
+    "    BB  BB         HHHHHHHHH          BB  BB   ",
+    "    HH  HH         BBBBBBBBB          HH  HH   ",
+    "    BB  BB         BBBBBBBBB          BB  BB   ",
+    "    BB  BB         BBBBBBBBB          BB  BB   ",
+    "    BB  BB        BBBBBBBBBBB         BB  BB   ",
+    "    BB  BB        HHHHHHHHHHH         BB  BB   ",
+    "    BB  BB      T BBBBBBBBBBB T       BB  BB   ",
+    "        LLLLLLLLLLBBBBBBBBBpppLLLLLLLLL        ",
+    "     BBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBB     ",
+    "  BBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBB  ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB...BBBBBBBBBBBBBBBBB",
+    "         BBBBBBBBBBBBBBBBBBpppBBBBBBBB         ",
+    "         BBBBBBBBBBBBBBBBBB...BBBBBBBB         ",
+    "         BBBBBBBBBBBBBBBBBB...BBBBBBBB         ",
+    "         BBBBBBBBBBBBBBBBBB...BBBBBBBB         ",
+    "         BB.........................BB         ",
+    "         BB.........................BB         ",
+    "         BB..T.........T.........T..BB         ",
+    "         BB.........................BB         ",
+    "         BB..Cc......Cc.......Cc....BB         ",
+    "         BB..cc......cc.......cc....BB         ",
+    "         BBBBBBBBBBBBBBBBBBBBBBBBBBBBB         ",
+    "         BBBBBBBBBBBBBBBBBBBBBBBBBBBBB         "
+   ],
+   "rooms": {
+    "court": [
+     8,
+     21,
+     38,
+     32
+    ],
+    "stair": [
+     27,
+     33,
+     29,
+     42
+    ],
+    "cache": [
+     11,
+     43,
+     35,
+     48
+    ]
+   },
+   "chests": [
+    [
+     13,
+     47,
+     "cache"
+    ],
+    [
+     21,
+     47,
+     "cache"
+    ],
+    [
+     30,
+     47,
+     "cache_deep"
+    ]
+   ],
+   "entrance": [
+    0,
+    32
+   ]
+  }
+ },
+ "SandMaze": {
+  "kind": "labyrinth",
+  "site": "underground",
+  "tile_map": {},
+  "chest_loot": {
+   "great": [
+    {
+     "item": "mod:CursedCartouche",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 8,
+     "max": 18
+    },
+    {
+     "item": "mod:SunstoneShard",
+     "min": 5,
+     "max": 10
+    }
+   ],
+   "dead_end": [
+    {
+     "item": "vanilla:Bone",
+     "min": 6,
+     "max": 14
+    },
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 1,
+     "max": 4
+    },
+    {
+     "item": "mod:ScarabCharm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25
+    },
+    {
+     "item": "vanilla:HealingPotion",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  "blueprint": {
+   "width": 56,
+   "height": 26,
+   "ground_row": 0,
+   "rows": [
+    "LL..LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+    "L..T......L.........L.......T........................T.L",
+    "L.........L.........L..................................L",
+    "L.........L.........L.Cc...............................L",
+    "L.........L.........L.cc.............KK................L",
+    "LLLLLLppppLppppLppppLLLLLLLLLLLLLLLLLLLLLppppLLLLLLppppL",
+    "L....L.........L......................T.L.........L....L",
+    "L....L.........L........................L.........L....L",
+    "L.Cc.L.........L........................L.........L....L",
+    "L.cc.L......KK.L........................L.........L.KK.L",
+    "LppppLLLLLLLLLLLLLLLL..............LppppLLLLLLppppLppppL",
+    "L..............L..T................L..T.L.......T.L....L",
+    "L..............L...................L....L.........L....L",
+    "L...........Cc.L...................L....L.........L....L",
+    "L.KK........cc.L...................L....L.........L....L",
+    "LppppLLLLLLLLLLLppppL..............LppppLppppLLLLLLppppL",
+    "L..T.L..T.........T.L..L....L...........L..T.L.........L",
+    "L....L..............L..L....L...........L....L.........L",
+    "L....L..............L..L....L...........L....L.........L",
+    "L....L..............L..L....L...........L....L.KK......L",
+    "LppppLppppLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLppppLppppLLLLLL",
+    "L................................T.........T.L..T......L",
+    "L............................................L.........L",
+    "L............................................L......Cc.L",
+    "L.KK..................KK.............KK......L......cc.L",
+    "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH"
+   ],
+   "rooms": {
+    "entrance_cell": [
+     1,
+     1,
+     4,
+     4
+    ],
+    "minotaur_lair": [
+     21,
+     6,
+     34,
+     19
+    ],
+    "chest_0": [
+     12,
+     13,
+     13,
+     14
+    ],
+    "chest_1": [
+     22,
+     3,
+     23,
+     4
+    ],
+    "chest_2": [
+     52,
+     23,
+     53,
+     24
+    ],
+    "chest_3": [
+     2,
+     8,
+     3,
+     9
+    ]
+   },
+   "chests": [
+    [
+     12,
+     13,
+     "great"
+    ],
+    [
+     22,
+     3,
+     "dead_end"
+    ],
+    [
+     52,
+     23,
+     "dead_end"
+    ],
+    [
+     2,
+     8,
+     "dead_end"
+    ]
+   ],
+   "entrance": [
+    2,
+    1
+   ]
+  }
+ },
+ "ScarabWatchtower": {
+  "kind": "watchtower",
+  "site": "desert",
+  "tile_map": {
+   "B": "MudBrick",
+   "G": "GoldenSandstone",
+   "H": "HieroglyphBrick",
+   "L": "LapisInlay"
+  },
+  "chest_loot": {
+   "top": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 2,
+     "max": 6
+    },
+    {
+     "item": "mod:SunstoneShard",
+     "min": 1,
+     "max": 3,
+     "chance": 0.5
+    },
+    {
+     "item": "vanilla:HealingPotion",
+     "min": 1,
+     "max": 2,
+     "chance": 0.5
+    }
+   ],
+   "base": [
+    {
+     "item": "vanilla:Bone",
+     "min": 4,
+     "max": 10
+    },
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 1,
+     "max": 3
+    }
+   ]
+  },
+  "blueprint": {
+   "width": 21,
+   "height": 52,
+   "ground_row": 48,
+   "rows": [
+    "                     ",
+    "                     ",
+    "                     ",
+    "          L          ",
+    "         LLL         ",
+    "       LLLLLLL       ",
+    "     LLLLLLLLLLL     ",
+    "   LLLLLLLLLLLLLLL   ",
+    "    B..R........B    ",
+    "    B.TR......T.B    ",
+    "    B..R........B    ",
+    "  BBB..R..Cc....BBB  ",
+    "  BBB..R..cc....BBB  ",
+    "  BBBBBRBBBBBBBBBBB  ",
+    "    BBBRBBBBBBBBB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.ppppppBB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.T.....BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    HH.R.ppppppHH    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.TpppppBB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    HH.R.......HH    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.ppppppBB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.......BB    ",
+    "    BB.R.T.....BB    ",
+    "    ...R.......BB    ",
+    "    ...R...Cc..BB    ",
+    "    ...R...cc..BB    ",
+    "BBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBB",
+    "                     ",
+    "                     "
+   ],
+   "rooms": {
+    "ground": [
+     6,
+     40,
+     14,
+     47
+    ],
+    "shaft": [
+     6,
+     15,
+     14,
+     39
+    ],
+    "lookout": [
+     5,
+     7,
+     15,
+     11
+    ]
+   },
+   "chests": [
+    [
+     11,
+     46,
+     "base"
+    ],
+    [
+     10,
+     11,
+     "top"
+    ]
+   ],
+   "entrance": [
+    4,
+    47
+   ]
+  }
+ },
+ "PylonGate": {
+  "kind": "gate",
+  "site": "desert",
+  "tile_map": {
+   "B": "SphinxLimestone",
+   "G": "GoldenSandstone",
+   "H": "HieroglyphBrick",
+   "L": "LapisInlay"
+  },
+  "chest_loot": {
+   "gate": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 2,
+     "max": 7
+    },
+    {
+     "item": "mod:SunstoneShard",
+     "min": 2,
+     "max": 4,
+     "chance": 0.6
+    },
+    {
+     "item": "mod:ScarabCharm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.15
+    }
+   ]
+  },
+  "blueprint": {
+   "width": 45,
+   "height": 30,
+   "ground_row": 26,
+   "rows": [
+    "                                             ",
+    "                      G                      ",
+    "                     GGG                     ",
+    "                     GGG                     ",
+    "    BBBBBBBBB BBBBBBBBBBBBBBBBB BBBBBBBBB    ",
+    "    BBBBBBBBB BHHHHHHHHHHHHHHHB BBBBBBBBB    ",
+    "    BBBBBBBBB BBBBBBBBBBBBBBBBB BBBBBBBBB    ",
+    "    BBBBBBBBB BBBBBBBBBBBBBBBBB BBBBBBBBB    ",
+    "    BBBBBBBBB  ...............  BBBBBBBBB    ",
+    "    B.......B  ...............  B.......B    ",
+    "   BB....R..BB ............... BB..R....BB   ",
+    "   BB....R..BB ............... BB..R....BB   ",
+    "   BB....R..BB ............... BB..R....BB   ",
+    "   BB....R..BB ............... BB..R....BB   ",
+    "   BB.T..RT.BB ..T.........T.. BB.TR..T.BB   ",
+    "   BB....R..BB ............... BB..R....BB   ",
+    "   BB....R..BB ............... BB..R....BB   ",
+    "   BB....R..BB ............... BB..R....BB   ",
+    "  BBB....R..BBB...............BBB..R....BBB  ",
+    "  BBB....R..BBB...............BBB..R....BBB  ",
+    "  BBB....R..BBB...............BBB..R....BBB  ",
+    "  BBB....R..BBB...............BBB..R....BBB  ",
+    "  BBB....R.........................R....BBB  ",
+    "  BBB.Cc.R.........................R.Cc.BBB  ",
+    "  BBB.cc.R.........................R.cc.BBB  ",
+    "  BBBBBBBBBBBBB...............BBBBBBBBBBBBB  ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "                                             ",
+    "                                             "
+   ],
+   "rooms": {
+    "passage": [
+     15,
+     8,
+     29,
+     25
+    ],
+    "west": [
+     5,
+     9,
+     11,
+     24
+    ],
+    "east": [
+     33,
+     9,
+     39,
+     24
+    ]
+   },
+   "chests": [
+    [
+     6,
+     23,
+     "gate"
+    ],
+    [
+     37,
+     23,
+     "gate"
+    ]
+   ],
+   "entrance": [
+    0,
+    25
+   ]
+  }
+ },
+ "OasisShrine": {
+  "kind": "ruined_shrine",
+  "site": "desert",
+  "tile_map": {
+   "B": "PharaohBrick",
+   "G": "GoldenSandstone",
+   "H": "HieroglyphBrick",
+   "L": "LapisInlay"
+  },
+  "chest_loot": {
+   "relic_a": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 1,
+     "max": 4
+    },
+    {
+     "item": "vanilla:Bone",
+     "min": 3,
+     "max": 8
+    }
+   ],
+   "relic_b": [
+    {
+     "item": "mod:SunstoneShard",
+     "min": 2,
+     "max": 5
+    }
+   ],
+   "relic_c": [
+    {
+     "item": "mod:CursedCartouche",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3
+    },
+    {
+     "item": "vanilla:GoldBar",
+     "min": 2,
+     "max": 5
+    },
+    {
+     "item": "vanilla:HealingPotion",
+     "min": 1,
+     "max": 2
+    }
+   ]
+  },
+  "blueprint": {
+   "width": 31,
+   "height": 24,
+   "ground_row": 10,
+   "rows": [
+    "                               ",
+    "                               ",
+    " BB....HH..................... ",
+    " BB....HH..........HH......... ",
+    " BB....HH..T.......TH......... ",
+    " BB....HH..........HH.......BB ",
+    " ......HH..HH.GGG..HH.......BB ",
+    " ......HH..HHGGGGG.HH..HH...BB ",
+    " ..B...HH..HHGGGGG.HH..HH...BB ",
+    "  GGGGGGGGGGGGGGGGG...GGGGGGG  ",
+    "BBBBBBBBBBBBBBBBBBB...BBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBB...BBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBB...BBBBBBBBB",
+    "    BBBBBBBBBBBBBBBpppBBBBB    ",
+    "    BBBBBBBBBBBBBBB...BBBBB    ",
+    "    BBBBBBBBBBBBBBB...BBBBB    ",
+    "    BBBBBBBBBBBBBBB...BBBBB    ",
+    "    BB...................BB    ",
+    "    BB.T.................BB    ",
+    "    BB...................BB    ",
+    "    BB...................BB    ",
+    "    BB.TCc...Cc...Cc.....BB    ",
+    "    BB..cc...cc...cc.....BB    ",
+    "    BBBBBBBBBBBBBBBBBBBBBBB    "
+   ],
+   "rooms": {
+    "court": [
+     2,
+     2,
+     28,
+     8
+    ],
+    "stair": [
+     19,
+     9,
+     21,
+     16
+    ],
+    "chamber": [
+     6,
+     17,
+     24,
+     22
+    ]
+   },
+   "chests": [
+    [
+     8,
+     21,
+     "relic_a"
+    ],
+    [
+     13,
+     21,
+     "relic_b"
+    ],
+    [
+     18,
+     21,
+     "relic_c"
+    ]
+   ],
+   "entrance": [
+    0,
+    8
+   ]
+  }
+ },
+ "StepPyramid": {
+  "kind": "ziggurat",
+  "site": "desert",
+  "tile_map": {
+   "B": "PharaohBrick",
+   "G": "GoldenSandstone",
+   "H": "HieroglyphBrick",
+   "L": "LapisInlay"
+  },
+  "chest_loot": {
+   "sanctum": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 3,
+     "max": 9
+    },
+    {
+     "item": "mod:SunstoneShard",
+     "min": 3,
+     "max": 6
+    },
+    {
+     "item": "mod:ScarabCharm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2
+    }
+   ],
+   "apex": [
+    {
+     "item": "mod:CursedCartouche",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5
+    },
+    {
+     "item": "vanilla:GoldBar",
+     "min": 4,
+     "max": 8
+    },
+    {
+     "item": "mod:Khopesh",
+     "min": 1,
+     "max": 1,
+     "chance": 0.15
+    }
+   ]
+  },
+  "blueprint": {
+   "width": 61,
+   "height": 46,
+   "ground_row": 42,
+   "rows": [
+    "                                                             ",
+    "                                                             ",
+    "                            GGGGG                            ",
+    "                          GGGGGGGGG                          ",
+    "                        GGGGGGGGGGGGG                        ",
+    "                         BBBBBBBBBBB                         ",
+    "                         BB...R...BB                         ",
+    "                         BB...R...BB                         ",
+    "                         BB.T.R.T.BB                         ",
+    "                         BBCc.R...BB                         ",
+    "                         BBcc.R...BB                         ",
+    "                         BBBB.R.BBBB                         ",
+    "                        HHHHH.R.HHHHH                        ",
+    "                        BBBBB.R.BBBBB                        ",
+    "                        BBBBB.R.BBBBB                        ",
+    "                        BBBBB.R.BBBBB                        ",
+    "                        BBBBB.R.BBBBB                        ",
+    "                        BBBBB.R.BBBBB                        ",
+    "                  HHHHHHHHHHH.R.HHHHHHHHHHH                  ",
+    "                  BBBBBBBBBBB.R.BBBBBBBBBBB                  ",
+    "                  BBBBBBBBBBB.R.BBBBBBBBBBB                  ",
+    "                  BBBBBBBBBBB.R.BBBBBBBBBBB                  ",
+    "                  BBBBBBBBBBB.R.BBBBBBBBBBB                  ",
+    "                  BBBBBBBBBBB.R.BBBBBBBBBBB                  ",
+    "            HHHHHHHHHHHHHHHHH.R.HHHHHHHHHHHHHHHHH            ",
+    "            BBBBBBBBBBBBBBBBB.R.BBBBBBBBBBBBBBBBB            ",
+    "            BBBBBBBBBBBBBBBBB.R.BBBBBBBBBBBBBBBBB            ",
+    "            BBBBBBBBBBBBBBBBB.R.BBBBBBBBBBBBBBBBB            ",
+    "            BBBBBBBBBBBBBBBBB.R.BBBBBBBBBBBBBBBBB            ",
+    "            BBBBBBBBBBBBBBBBB.R.BBBBBBBBBBBBBBBBB            ",
+    "      HHHHHHHHHHHHHHHHHHHHHHH.R.HHHHHHHHHHHHHHHHHHHHHHH      ",
+    "      BBBBBBBBBBBBBBBBBBBBBBB.R.BBBBBBBBBBBBBBBBBBBBBBB      ",
+    "      BBBBBBBBBBBBBBBBBBBBBBB.R.BBBBBBBBBBBBBBBBBBBBBBB      ",
+    "      BBBBBBBBBBBBBBBBBBBBBBB.R.BBBBBBBBBBBBBBBBBBBBBBB      ",
+    "      BBBBBBBBB...............................BBBBBBBBB      ",
+    "      BBBBBBBBB...............................BBBBBBBBB      ",
+    "HHHHHHHHHHHHHHH...T.....T...........T.....T...HHHHHHHHHHHHHHH",
+    "BBBBBBBBBBBBBBB...............................BBBBBBBBBBBBBBB",
+    "..............................................BBBBBBBBBBBBBBB",
+    "..............................................BBBBBBBBBBBBBBB",
+    ".................Cc......................Cc...BBBBBBBBBBBBBBB",
+    ".................cc......................cc...BBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "                                                             ",
+    "                                                             "
+   ],
+   "rooms": {
+    "door_hall": [
+     0,
+     38,
+     15,
+     41
+    ],
+    "sanctum": [
+     15,
+     34,
+     45,
+     41
+    ],
+    "temple": [
+     27,
+     6,
+     33,
+     10
+    ]
+   },
+   "chests": [
+    [
+     17,
+     40,
+     "sanctum"
+    ],
+    [
+     41,
+     40,
+     "sanctum"
+    ],
+    [
+     27,
+     9,
+     "apex"
+    ]
+   ],
+   "entrance": [
+    0,
+    41
+   ]
+  }
+ },
+ "BuriedVaultOne": {
+  "kind": "buried_vault",
+  "site": "buried",
+  "tile_map": {
+   "B": "SphinxLimestone",
+   "G": "GoldenSandstone",
+   "H": "HieroglyphBrick",
+   "L": "LapisInlay"
+  },
+  "chest_loot": {
+   "vault": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 5,
+     "max": 12
+    },
+    {
+     "item": "vanilla:GoldBar",
+     "min": 8,
+     "max": 16
+    },
+    {
+     "item": "mod:CursedCartouche",
+     "chance": 0.5
+    },
+    {
+     "item": "mod:Khopesh",
+     "chance": 0.25
+    }
+   ]
+  },
+  "blueprint": {
+   "width": 27,
+   "height": 15,
+   "ground_row": 0,
+   "rows": [
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBGGGGGGGGGGGGGGGGGGGGGGGBB",
+    "BB..H.........H..........BB",
+    "BB..H.........H..........BB",
+    "BB.TH.........H....H...T.BB",
+    "BB..H.........H....H.....BB",
+    "BB..H.........H....H.....BB",
+    "BB..H.........H....H.....BB",
+    "BB..H....H....H....H.....BB",
+    "BB..H....H....H....H.....BB",
+    "BB..H..CcH....H....H.Cc..BB",
+    "BB..H..ccHB.KKK.B..H.cc..BB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   ],
+   "rooms": {
+    "hall": [
+     2,
+     3,
+     24,
+     12
+    ]
+   },
+   "chests": [
+    [
+     21,
+     11,
+     "vault"
+    ],
+    [
+     7,
+     11,
+     "vault"
+    ]
+   ],
+   "entrance": [
+    2,
+    12
+   ]
+  }
+ },
+ "BuriedVaultTwo": {
+  "kind": "buried_vault",
+  "site": "buried",
+  "tile_map": {
+   "B": "SphinxLimestone",
+   "G": "GoldenSandstone",
+   "H": "HieroglyphBrick",
+   "L": "LapisInlay"
+  },
+  "chest_loot": {
+   "vault": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 5,
+     "max": 12
+    },
+    {
+     "item": "vanilla:GoldBar",
+     "min": 8,
+     "max": 16
+    },
+    {
+     "item": "mod:CursedCartouche",
+     "chance": 0.5
+    },
+    {
+     "item": "mod:Khopesh",
+     "chance": 0.25
+    }
+   ]
+  },
+  "blueprint": {
+   "width": 27,
+   "height": 15,
+   "ground_row": 0,
+   "rows": [
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBGGGGGGGGGGGGGGGGGGGGGGGBB",
+    "BB..H....H....H..........BB",
+    "BB..H....H....H..........BB",
+    "BB.TH....H....H....H...T.BB",
+    "BB..H....H....H....H.....BB",
+    "BB..H....H....H....H.....BB",
+    "BB..H....H....H....H.....BB",
+    "BB..H....H....H....H.....BB",
+    "BB..H....H....H....H.....BB",
+    "BB..H..CcH....H....H.Cc..BB",
+    "BB..H..ccH.BKKKBB..H.cc..BB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   ],
+   "rooms": {
+    "hall": [
+     2,
+     3,
+     24,
+     12
+    ]
+   },
+   "chests": [
+    [
+     21,
+     11,
+     "vault"
+    ],
+    [
+     7,
+     11,
+     "vault"
+    ]
+   ],
+   "entrance": [
+    2,
+    12
+   ]
+  }
+ },
+ "BuriedVaultThree": {
+  "kind": "buried_vault",
+  "site": "buried",
+  "tile_map": {
+   "B": "SphinxLimestone",
+   "G": "GoldenSandstone",
+   "H": "HieroglyphBrick",
+   "L": "LapisInlay"
+  },
+  "chest_loot": {
+   "vault": [
+    {
+     "item": "vanilla:GoldCoin",
+     "min": 5,
+     "max": 12
+    },
+    {
+     "item": "vanilla:GoldBar",
+     "min": 8,
+     "max": 16
+    },
+    {
+     "item": "mod:CursedCartouche",
+     "chance": 0.5
+    },
+    {
+     "item": "mod:Khopesh",
+     "chance": 0.25
+    }
+   ]
+  },
+  "blueprint": {
+   "width": 27,
+   "height": 15,
+   "ground_row": 0,
+   "rows": [
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBGGGGGGGGGGGGGGGGGGGGGGGBB",
+    "BB..H..............H.....BB",
+    "BB..H..............H.....BB",
+    "BB.TH..............H...T.BB",
+    "BB..H..............H.....BB",
+    "BB..H..............H.....BB",
+    "BB..H..............H.....BB",
+    "BB..H....H....H....H.....BB",
+    "BB..H....H....H....H.....BB",
+    "BB..H..CcH....H....H.Cc..BB",
+    "BB..H..ccH..KKK....H.cc..BB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   ],
+   "rooms": {
+    "hall": [
+     2,
+     3,
+     24,
+     12
+    ]
+   },
+   "chests": [
+    [
+     21,
+     11,
+     "vault"
+    ],
+    [
+     7,
+     11,
+     "vault"
+    ]
+   ],
+   "entrance": [
+    2,
+    12
+   ]
+  }
+ }
+}

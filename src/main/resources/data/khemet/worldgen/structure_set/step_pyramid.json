@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "khemet:step_pyramid",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 52,
+    "separation": 18,
+    "salt": 8123428
+  }
+}

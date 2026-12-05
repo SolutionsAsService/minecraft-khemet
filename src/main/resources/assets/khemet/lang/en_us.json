@@ -63,6 +63,8 @@
   "entity.khemet.royal_mummy": "Royal Mummy",
   "item.khemet.mummy_spawn_egg": "Mummy Spawn Egg",
   "item.khemet.royal_mummy_spawn_egg": "Royal Mummy Spawn Egg",
+  "entity.khemet.chariot": "Chariot",
+  "item.khemet.chariot_spawn_egg": "Chariot Spawn Egg",
   "entity.khemet.cobra": "Cobra",
   "item.khemet.cobra_spawn_egg": "Cobra Spawn Egg",
   "entity.khemet.crocodile": "Crocodile",
@@ -75,6 +77,15 @@
   "item.khemet.sun_pharaoh_spawn_egg": "The Sun Pharaoh Spawn Egg",
   "entity.khemet.tomb_guardian": "Tomb Guardian",
   "item.khemet.tomb_guardian_spawn_egg": "Tomb Guardian Spawn Egg",
-  "entity.khemet.chariot": "Chariot",
-  "item.khemet.chariot_spawn_egg": "Chariot Spawn Egg"
+  "structure.khemet.grand_pyramid": "Grand Pyramid",
+  "structure.khemet.great_sphinx": "Great Sphinx",
+  "structure.khemet.obelisk_court": "Obelisk Court",
+  "structure.khemet.sand_maze": "Sand Maze",
+  "structure.khemet.scarab_watchtower": "Scarab Watchtower",
+  "structure.khemet.pylon_gate": "Pylon Gate",
+  "structure.khemet.oasis_shrine": "Oasis Shrine",
+  "structure.khemet.step_pyramid": "Step Pyramid",
+  "structure.khemet.buried_vault_one": "Buried Vault I",
+  "structure.khemet.buried_vault_two": "Buried Vault II",
+  "structure.khemet.buried_vault_three": "Buried Vault III"
 }

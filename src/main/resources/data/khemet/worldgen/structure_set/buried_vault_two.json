@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "khemet:buried_vault_two",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 26,
+    "separation": 8,
+    "salt": 8123430
+  }
+}

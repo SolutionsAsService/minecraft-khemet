@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "khemet:grand_pyramid",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 64,
+    "separation": 22,
+    "salt": 8123421
+  }
+}
