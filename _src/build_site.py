@@ -9,7 +9,7 @@ entity classes. In-game photographs are read from site/img/shots/ and a page nev
 
 This script writes the site's DATA: web/lib/pages.json (title, description and body of each page) and web/lib/khemet.css, plus
 the images in site/img. The pages themselves are a SvelteKit app (svelte.config.js, web/): `npm run build` renders them into site/.
-The output (site/) is committed. The deploy serves it as static files and never runs this script or Nuxt. The build fails when the
+The output (site/) is committed. The deploy serves it as static files and never runs this script or SvelteKit. The build fails when the
 palette or the Shadw/Vercel deploy files do not hold (see check_palette and check_deploy).
 """
 
